@@ -33,6 +33,10 @@ frontend/coverage/
 
 # Runtime / generated backups
 backups/
+rub internal bd render.txt
+*.dpapi
+*.dump
+*.dump.age
 *.sql.bak
 
 # Temporary files
